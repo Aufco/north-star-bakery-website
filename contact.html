@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>North Star Bakery | Contact and Pre-Orders</title>
+</head>
+<body>
+    <header>
+        <img src="Bakery_c/bakery-logo_c.png" alt="North Star Bakery logo featuring a bread loaf with wheat stalks">
+        <nav aria-label="Main navigation">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Our Products</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact and Pre-Orders</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Contact and Pre-Orders</h1>
+        <p>
+            Have a question about today's menu or want to reserve bread, pastries, or a custom cake
+            for pickup? Use the form below and our team will follow up by email.
+        </p>
+
+        <section>
+            <h2>Location and Hours of Operation</h2>
+            <p>Address: 412 Maple Street, Suite B, Brookside</p>
+            <p>Phone: (555) 234-5678</p>
+            <p>Email: hello@northstarbakery.example</p>
+            <ul>
+                <li>Tuesday through Friday: 6:30 AM to 5:00 PM</li>
+                <li>Saturday and Sunday: 7:00 AM to 3:00 PM</li>
+                <li>Monday: Closed</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Inquiry and Pre-Order Request Form</h2>
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Your Contact Information</legend>
+                    <p>
+                        <label for="customer-name">Full Name (required)</label><br>
+                        <input type="text" id="customer-name" name="customer_name" required minlength="2">
+                    </p>
+                    <p>
+                        <label for="customer-email">Email Address (required)</label><br>
+                        <input type="email" id="customer-email" name="customer_email" required>
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Order or Inquiry Details</legend>
+                    <p>
+                        <label for="pickup-date">Preferred Pickup Date (required)</label><br>
+                        <input type="date" id="pickup-date" name="pickup_date" required>
+                    </p>
+                    <p>
+                        <label for="request-type">Request Type (required)</label><br>
+                        <select id="request-type" name="request_type" required>
+                            <option value="">Select a request type</option>
+                            <option value="pre-order">Pre-Order for Pickup</option>
+                            <option value="event-inquiry">Event or Catering Inquiry</option>
+                            <option value="general-question">General Question</option>
+                        </select>
+                    </p>
+                    <p>
+                        <label for="item-details">Item Details (required)</label><br>
+                        <textarea id="item-details" name="item_details" rows="4" cols="40" required minlength="5"></textarea>
+                    </p>
+                    <p>
+                        <label for="allergy-notes">Allergy Notes (optional)</label><br>
+                        <input type="text" id="allergy-notes" name="allergy_notes">
+                    </p>
+                </fieldset>
+
+                <p>
+                    <button type="submit">Send Request</button>
+                </p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>North Star Bakery | 412 Maple Street, Brookside | (555) 234-5678</p>
+        <p>&copy; 2026 North Star Bakery. Freshly baked every morning.</p>
+    </footer>
+</body>
+</html>
