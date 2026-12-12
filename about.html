@@ -4,18 +4,21 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>North Star Bakery | About Us</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
     <header>
-        <img src="Bakery_c/bakery-logo_c.png" alt="North Star Bakery logo featuring a bread loaf with wheat stalks">
-        <nav aria-label="Main navigation">
-            <ul>
-                <li><a href="index.html">Home</a></li>
-                <li><a href="products.html">Our Products</a></li>
-                <li><a href="about.html">About Us</a></li>
-                <li><a href="contact.html">Contact and Pre-Orders</a></li>
-            </ul>
-        </nav>
+        <div class="header-inner">
+            <img src="Bakery_c/bakery-logo_c.png" alt="North Star Bakery logo featuring a bread loaf with wheat stalks">
+            <nav aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="products.html">Our Products</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact and Pre-Orders</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
     <main>
@@ -44,21 +47,29 @@
 
         <section>
             <h2>Meet Our Staff</h2>
-            <h3>Clara Morales, Head Baker and Founder</h3>
-            <p>
-                Clara leads our early morning hearth bake and maintains the bakery's original
-                sourdough starter, which has been fed daily since opening week.
-            </p>
-            <h3>Devon Patel, Lead Pastry Chef</h3>
-            <p>
-                Devon oversees laminated croissants, danishes, and seasonal fruit tarts, blending
-                classic French technique with warm hometown flavors.
-            </p>
-            <h3>Hannah Brooks, Customer and Event Coordinator</h3>
-            <p>
-                Hannah greets morning guests at the counter and helps families and event planners
-                coordinate custom cake orders and morning pastry boxes.
-            </p>
+            <div class="staff-grid">
+                <article class="staff-card">
+                    <h3>Clara Morales, Head Baker and Founder</h3>
+                    <p>
+                        Clara leads our early morning hearth bake and maintains the bakery's original
+                        sourdough starter, which has been fed daily since opening week.
+                    </p>
+                </article>
+                <article class="staff-card">
+                    <h3>Devon Patel, Lead Pastry Chef</h3>
+                    <p>
+                        Devon oversees laminated croissants, danishes, and seasonal fruit tarts, blending
+                        classic French technique with warm hometown flavors.
+                    </p>
+                </article>
+                <article class="staff-card">
+                    <h3>Hannah Brooks, Customer and Event Coordinator</h3>
+                    <p>
+                        Hannah greets morning guests at the counter and helps families and event planners
+                        coordinate custom cake orders and morning pastry boxes.
+                    </p>
+                </article>
+            </div>
         </section>
 
         <section>
