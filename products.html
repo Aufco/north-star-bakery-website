@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>North Star Bakery | Our Products</title>
     <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
 </head>
 <body>
     <header>
@@ -74,6 +75,32 @@
                         <li>Custom Celebration Cakes: Made to order for birthdays and neighborhood events ($45.00 to $65.00)</li>
                     </ul>
                 </article>
+            </div>
+        </section>
+
+        <section id="preorder-builder">
+            <h2>Build Your Pre-Order List</h2>
+            <p>
+                Filter our baked goods by category and save items to your pre-order list. When you
+                visit our contact page, your saved items will fill into the request form automatically.
+            </p>
+            <div class="filter-controls" role="group" aria-label="Filter bakery items by category">
+                <button type="button" class="filter-btn active-filter" data-category="all" aria-pressed="true">All</button>
+                <button type="button" class="filter-btn" data-category="breads" aria-pressed="false">Breads</button>
+                <button type="button" class="filter-btn" data-category="pastries" aria-pressed="false">Pastries</button>
+                <button type="button" class="filter-btn" data-category="cakes" aria-pressed="false">Cakes</button>
+            </div>
+            <p id="filter-status" class="filter-status" aria-live="polite">Showing 9 items in all categories.</p>
+            <div id="interactive-products" class="interactive-grid"></div>
+
+            <div class="saved-panel">
+                <h3>Saved Pre-Order Items (<span id="saved-count">0</span>)</h3>
+                <p id="saved-empty">You have not saved any bakery items yet.</p>
+                <ul id="saved-list" class="saved-list"></ul>
+                <div class="saved-actions">
+                    <button type="button" id="clear-saved-btn" class="clear-btn">Clear Saved Items</button>
+                    <a href="contact.html">Continue to Pre-Order Form</a>
+                </div>
             </div>
         </section>
 
